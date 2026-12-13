@@ -34,6 +34,25 @@ export default function Works() {
       <h2 className=" mb-4">Full-Length Poetry Books</h2>
 
       <div className="flex justify-between">
+      <div className="m-1 md:w-56 md:p-4 bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 transition-transform transform hover:scale-105 hover:shadow-lg">
+          <a
+            href="https://nupress.northwestern.edu/9798899480805/miracle-fever/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block m-1"
+          >
+            <img
+              // src="/mark-cayanan/img/unanimal.jpg"
+              src="https://res.cloudinary.com/dvwnqprsp/image/upload/v1797172780/Mark-Cayanan/9798899480805_tmfqpg.avif"
+              alt="unanimal"
+              className="h-32 md:h-56 w-32 md:w-48 md:mb-4 rounded-lg transition-opacity"
+            />
+            <h5 className="mb-2 text-sm sm:text-xl font-semibold tracking-tight text-gray-900 dark:text-white">
+              Miracle Fever
+            </h5>
+            <h5 className="text-xs md:text-base">Northwestern University Press, 2026</h5>
+          </a>
+        </div>
 
         <div className="m-1 md:w-56 md:p-4 bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 transition-transform transform hover:scale-105 hover:shadow-lg">
           <a
@@ -102,6 +121,18 @@ export default function Works() {
 
       <h2 className=" mt-8 mb-4">Chapbooks</h2>
       <ul>
+      <li>
+          <i>
+            <a
+              href="https://roelsbookshop.com/product/mortality-oclock-16-sonnets-by-mark-anthony-cayanan/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Mortality o'clock.
+            </a>
+          </i>{" "}
+          Gacha Press, 2026.
+        </li>
         <li>
           <i>Long Hunger.</i> Youth & Beauty Brigade, 2017.
         </li>
