@@ -174,10 +174,87 @@ export default function Works() {
         </li>
       </ul>
 
+
+
+
+
       <h2 className=" mt-8 mb-4">
         Recent Publications in Anthologies, Journals, and Magazines
       </h2>
       <ul>
+
+
+
+
+
+        <li>
+          <a
+            href="https://diodepoetry.com/cayanan_mark-anthony/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            “Ecstasy Facsimile” 
+          </a>{" "}(I will love you with a clarity) and “Ecstasy Facsimile” (Soon we’ll belong to a time of joy) in
+           {" "}<i>Diode Poetry Journal</i>
+        </li>
+
+
+
+        <li>
+          <a
+          //Link should be changed
+            href="https://drive.google.com/file/d/1BXi2UM5hq8FTcs-3TxlUsbe-Qtg3E2B6/view"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            “The Given Life” 
+          </a>{" "}and “Census” 
+           in <i>The Georgia Review </i>
+        </li>
+
+          <li>
+          <a
+            href="https://www.likeafield.com/2026/winter/mark-anthony-cayanan/ecstasy-facsimile"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            “Ecstasy Facsimile” (Like someone whose best years were lived decades ago) and “Ecstasy Facsimile” (I’ve missed out on so much)
+          </a>{" "}
+           in <i>like a field</i>
+        </li>
+          <li>
+          <a
+            href="https://newohioreview.org/2025/12/02/ecstasy-facsimile/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            “Ecstasy Facsimile” 
+          </a>{" "}(Guess manageable despair arrives on time today)
+           in <i>New Ohio Review</i>
+        </li>
+          <li>
+          <a
+            href="https://www.harvardreview.org/content/ecstasy-facsimile/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            “Ecstasy Facsimile” 
+          </a>{" "}(I see deer loping toward the apple trees)
+           in <i>Harvard Review</i>
+        </li>
+          <li>
+          <p>“Fever Town” in <i>The Midwest Quarterly</i> </p>
+        </li>
+          <li>
+          <a
+            href="https://www.thecommononline.org/ecstasy-facsimile/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            “Wind and Teeth” 
+          </a>{" "}
+           in <i>Australian Poetry Journal</i>
+        </li>
       <li>
           <a
             href="https://www.thecommononline.org/ecstasy-facsimile/"

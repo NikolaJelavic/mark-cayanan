@@ -117,6 +117,29 @@ export default function Presence() {
 
       <h2 className=" mt-8 mb-4">Reviews and Write-ups</h2>
       <ul>
+
+          <li>
+          Review of{" "}<i>Miracle Fever</i>, Eileen Tabios, {" "}
+          <a
+            href="https://halohaloreview.blogspot.com/2026/11/miracle-fever-by-mark-anthony-cayanan.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i>The Halo-Halo Review </i> 
+          </a>
+        </li>
+          <li>
+          Recommendation for{" "}<i>Miracle Fever</i>, Rebecca Morgan Frank, {" "}
+          <a
+            href="https://lithub.com/glass-skulls-luminosity-soup-and-other-miracles-new-poetry-to-read-this-november/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i>Literary Hub</i>
+          </a>
+        </li>
+
+
         <li>
           A Conversation with Cyril Wong,{" "}
           <a
@@ -162,9 +185,23 @@ export default function Presence() {
         </li> */}
 
       </ul>
-
+          <br></br>
       <div className="mt-2">
-
+        <div className="aspect-w-16 aspect-h-9 mb-12">
+          <div>
+            <iframe
+              src="https://www.youtube.com/embed/7KbveCFpOjo?start=1461"
+              allow="autoplay; fullscreen"
+              title="Embedded YT Video"
+              className="w-full h-full"
+            ></iframe>
+            <p className="">
+              &quot;A Poetics of Lyric Refusal,&quot; Poetry Reading{" "}<i>Tenure Lecture Spotlight</i> ,UP Department of English and Comparative Literature
+              <i>Metro Serye</i>
+            </p>
+          </div>
+        </div>
+<br></br>
       <div className="aspect-w-16 aspect-h-9 mb-32 mt-10">
           <div>
             <iframe
